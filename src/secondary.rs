@@ -101,7 +101,7 @@ impl<T> Slot<T> {
 /// Example usage:
 ///
 /// ```
-/// # use slotmap::*;
+/// # use slotmap_fork_lmondada::*;
 /// let mut players = SlotMap::new();
 /// let mut health = SecondaryMap::new();
 /// let mut ammo = SecondaryMap::new();
@@ -131,7 +131,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sec: SecondaryMap<DefaultKey, i32> = SecondaryMap::new();
     /// ```
     pub fn new() -> Self {
@@ -148,7 +148,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm: SlotMap<_, i32> = SlotMap::with_capacity(10);
     /// let mut sec: SecondaryMap<DefaultKey, i32> = SecondaryMap::with_capacity(sm.capacity());
     /// ```
@@ -167,7 +167,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let k = sm.insert(4);
     /// let mut squared = SecondaryMap::new();
@@ -184,7 +184,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sec: SecondaryMap<DefaultKey, i32> = SecondaryMap::new();
     /// assert!(sec.is_empty());
     /// ```
@@ -198,7 +198,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sec: SecondaryMap<DefaultKey, i32> = SecondaryMap::with_capacity(10);
     /// assert!(sec.capacity() >= 10);
     /// ```
@@ -221,7 +221,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sec: SecondaryMap<DefaultKey, i32> = SecondaryMap::with_capacity(10);
     /// assert!(sec.capacity() >= 10);
     /// sec.set_capacity(1000);
@@ -246,7 +246,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sec: SecondaryMap<DefaultKey, i32> = SecondaryMap::with_capacity(10);
     /// assert!(sec.capacity() >= 10);
     /// sec.try_set_capacity(1000).unwrap();
@@ -269,7 +269,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let k = sm.insert(4);
     /// let mut squared = SecondaryMap::new();
@@ -294,7 +294,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let k = sm.insert(4);
     /// let mut squared = SecondaryMap::new();
@@ -340,7 +340,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut squared = SecondaryMap::new();
     /// let k = sm.insert(4);
@@ -381,7 +381,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
     ///
@@ -419,7 +419,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
     /// for i in 0..10 {
@@ -447,7 +447,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// # use std::iter::FromIterator;
     /// let mut sm = SlotMap::new();
     /// let k = sm.insert(0);
@@ -466,7 +466,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let key = sm.insert("foo");
     /// let mut sec = SecondaryMap::new();
@@ -494,7 +494,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let key = sm.insert("foo");
     /// let mut sec = SecondaryMap::new();
@@ -514,7 +514,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let key = sm.insert("test");
     /// let mut sec = SecondaryMap::new();
@@ -543,7 +543,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let key = sm.insert("foo");
     /// let mut sec = SecondaryMap::new();
@@ -567,7 +567,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
     /// let ka = sm.insert(()); sec.insert(ka, "butter");
@@ -645,7 +645,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
     /// let ka = sm.insert(()); sec.insert(ka, "butter");
@@ -677,7 +677,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
     /// let k0 = sm.insert(0); sec.insert(k0, 10);
@@ -706,7 +706,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
     /// let k0 = sm.insert(1); sec.insert(k0, 10);
@@ -740,7 +740,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// # use std::collections::HashSet;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
@@ -764,7 +764,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// # use std::collections::HashSet;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
@@ -788,7 +788,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// # use std::collections::HashSet;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
@@ -813,7 +813,7 @@ impl<K: Key, V> SecondaryMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
     /// let k = sm.insert(1);
@@ -954,7 +954,7 @@ impl<'a, K: Key, V> Entry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
     ///
@@ -975,7 +975,7 @@ impl<'a, K: Key, V> Entry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
     ///
@@ -995,7 +995,7 @@ impl<'a, K: Key, V> Entry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec: SecondaryMap<_, ()> = SecondaryMap::new();
     ///
@@ -1016,7 +1016,7 @@ impl<'a, K: Key, V> Entry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
     ///
@@ -1047,7 +1047,7 @@ impl<'a, K: Key, V: Default> Entry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec: SecondaryMap<_, Option<i32>> = SecondaryMap::new();
     ///
@@ -1066,7 +1066,7 @@ impl<'a, K: Key, V> OccupiedEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
     ///
@@ -1083,8 +1083,8 @@ impl<'a, K: Key, V> OccupiedEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
-    /// # use slotmap::secondary::Entry;
+    /// # use slotmap_fork_lmondada::*;
+    /// # use slotmap_fork_lmondada::secondary::Entry;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
     ///
@@ -1105,8 +1105,8 @@ impl<'a, K: Key, V> OccupiedEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
-    /// # use slotmap::secondary::Entry;
+    /// # use slotmap_fork_lmondada::*;
+    /// # use slotmap_fork_lmondada::secondary::Entry;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
     ///
@@ -1129,8 +1129,8 @@ impl<'a, K: Key, V> OccupiedEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
-    /// # use slotmap::secondary::Entry;
+    /// # use slotmap_fork_lmondada::*;
+    /// # use slotmap_fork_lmondada::secondary::Entry;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
     ///
@@ -1156,8 +1156,8 @@ impl<'a, K: Key, V> OccupiedEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
-    /// # use slotmap::secondary::Entry;
+    /// # use slotmap_fork_lmondada::*;
+    /// # use slotmap_fork_lmondada::secondary::Entry;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
     ///
@@ -1184,8 +1184,8 @@ impl<'a, K: Key, V> OccupiedEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
-    /// # use slotmap::secondary::Entry;
+    /// # use slotmap_fork_lmondada::*;
+    /// # use slotmap_fork_lmondada::secondary::Entry;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
     ///
@@ -1207,8 +1207,8 @@ impl<'a, K: Key, V> OccupiedEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
-    /// # use slotmap::secondary::Entry;
+    /// # use slotmap_fork_lmondada::*;
+    /// # use slotmap_fork_lmondada::secondary::Entry;
     ///
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();
@@ -1238,8 +1238,8 @@ impl<'a, K: Key, V> VacantEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
-    /// # use slotmap::secondary::Entry;
+    /// # use slotmap_fork_lmondada::*;
+    /// # use slotmap_fork_lmondada::secondary::Entry;
     ///
     /// let mut sm = SlotMap::new();
     /// let mut sec: SecondaryMap<_, ()> = SecondaryMap::new();
@@ -1260,8 +1260,8 @@ impl<'a, K: Key, V> VacantEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
-    /// # use slotmap::secondary::Entry;
+    /// # use slotmap_fork_lmondada::*;
+    /// # use slotmap_fork_lmondada::secondary::Entry;
     ///
     /// let mut sm = SlotMap::new();
     /// let mut sec = SecondaryMap::new();

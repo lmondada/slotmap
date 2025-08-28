@@ -90,7 +90,7 @@ macro_rules! fuzz_slotmap {
                         }
                     }
 
-                    let result: [slotmap::DefaultKey; 4] = disjoint_keys.try_into().unwrap();
+                    let result: [slotmap_fork_lmondada::DefaultKey; 4] = disjoint_keys.try_into().unwrap();
 
                     if let Some(idxs) = map.get_disjoint_mut(result) {
                         for item in idxs {

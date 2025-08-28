@@ -49,7 +49,7 @@ struct Slot<T> {
 /// Example usage:
 ///
 /// ```
-/// # use slotmap::*;
+/// # use slotmap_fork_lmondada::*;
 /// let mut players = SlotMap::new();
 /// let mut health = SparseSecondaryMap::new();
 /// let mut ammo = SparseSecondaryMap::new();
@@ -79,7 +79,7 @@ impl<K: Key, V> SparseSecondaryMap<K, V, hash_map::RandomState> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sec: SparseSecondaryMap<DefaultKey, i32> = SparseSecondaryMap::new();
     /// ```
     pub fn new() -> Self {
@@ -94,7 +94,7 @@ impl<K: Key, V> SparseSecondaryMap<K, V, hash_map::RandomState> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm: SlotMap<_, i32> = SlotMap::with_capacity(10);
     /// let mut sec: SparseSecondaryMap<DefaultKey, i32> =
     ///     SparseSecondaryMap::with_capacity(sm.capacity());
@@ -118,7 +118,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     ///
     /// ```
     /// # use std::collections::hash_map::RandomState;
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm: SlotMap<_, i32> = SlotMap::with_capacity(10);
     /// let mut sec: SparseSecondaryMap<DefaultKey, i32, _> =
     ///     SparseSecondaryMap::with_hasher(RandomState::new());
@@ -140,7 +140,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     ///
     /// ```
     /// # use std::collections::hash_map::RandomState;
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm: SlotMap<_, i32> = SlotMap::with_capacity(10);
     /// let mut sec: SparseSecondaryMap<DefaultKey, i32, _> =
     ///     SparseSecondaryMap::with_capacity_and_hasher(10, RandomState::new());
@@ -157,7 +157,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let k = sm.insert(4);
     /// let mut squared = SparseSecondaryMap::new();
@@ -174,7 +174,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sec: SparseSecondaryMap<DefaultKey, i32> = SparseSecondaryMap::new();
     /// assert!(sec.is_empty());
     /// ```
@@ -188,7 +188,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sec: SparseSecondaryMap<DefaultKey, i32> = SparseSecondaryMap::with_capacity(10);
     /// assert!(sec.capacity() >= 10);
     /// ```
@@ -207,7 +207,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sec: SparseSecondaryMap<DefaultKey, i32> = SparseSecondaryMap::new();
     /// sec.reserve(10);
     /// assert!(sec.capacity() >= 10);
@@ -223,7 +223,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sec: SparseSecondaryMap<DefaultKey, i32> = SparseSecondaryMap::new();
     /// sec.try_reserve(10).unwrap();
     /// assert!(sec.capacity() >= 10);
@@ -239,7 +239,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let k = sm.insert(4);
     /// let mut squared = SparseSecondaryMap::new();
@@ -261,7 +261,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let k = sm.insert(4);
     /// let mut squared = SparseSecondaryMap::new();
@@ -312,7 +312,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut squared = SparseSecondaryMap::new();
     /// let k = sm.insert(4);
@@ -350,7 +350,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
     ///
@@ -381,7 +381,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
     /// for i in 0..10 {
@@ -406,7 +406,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// # use std::iter::FromIterator;
     /// let mut sm = SlotMap::new();
     /// let k = sm.insert(0);
@@ -428,7 +428,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let key = sm.insert("foo");
     /// let mut sec = SparseSecondaryMap::new();
@@ -456,7 +456,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let key = sm.insert("foo");
     /// let mut sec = SparseSecondaryMap::new();
@@ -475,7 +475,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let key = sm.insert("test");
     /// let mut sec = SparseSecondaryMap::new();
@@ -504,7 +504,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let key = sm.insert("foo");
     /// let mut sec = SparseSecondaryMap::new();
@@ -527,7 +527,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
     /// let ka = sm.insert(()); sec.insert(ka, "butter");
@@ -599,7 +599,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
     /// let ka = sm.insert(()); sec.insert(ka, "butter");
@@ -631,7 +631,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
     /// let k0 = sm.insert(0); sec.insert(k0, 10);
@@ -659,7 +659,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
     /// let k0 = sm.insert(1); sec.insert(k0, 10);
@@ -692,7 +692,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// # use std::collections::HashSet;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
@@ -716,7 +716,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// # use std::collections::HashSet;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
@@ -740,7 +740,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// # use std::collections::HashSet;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
@@ -765,7 +765,7 @@ impl<K: Key, V, S: hash::BuildHasher> SparseSecondaryMap<K, V, S> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
     /// let k = sm.insert(1);
@@ -950,7 +950,7 @@ impl<'a, K: Key, V> Entry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
     ///
@@ -971,7 +971,7 @@ impl<'a, K: Key, V> Entry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
     ///
@@ -991,7 +991,7 @@ impl<'a, K: Key, V> Entry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec: SparseSecondaryMap<_, ()> = SparseSecondaryMap::new();
     ///
@@ -1012,7 +1012,7 @@ impl<'a, K: Key, V> Entry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
     ///
@@ -1043,7 +1043,7 @@ impl<'a, K: Key, V: Default> Entry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec: SparseSecondaryMap<_, Option<i32>> = SparseSecondaryMap::new();
     ///
@@ -1062,7 +1062,7 @@ impl<'a, K: Key, V> OccupiedEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
     ///
@@ -1079,8 +1079,8 @@ impl<'a, K: Key, V> OccupiedEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
-    /// # use slotmap::sparse_secondary::Entry;
+    /// # use slotmap_fork_lmondada::*;
+    /// # use slotmap_fork_lmondada::sparse_secondary::Entry;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
     ///
@@ -1101,8 +1101,8 @@ impl<'a, K: Key, V> OccupiedEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
-    /// # use slotmap::sparse_secondary::Entry;
+    /// # use slotmap_fork_lmondada::*;
+    /// # use slotmap_fork_lmondada::sparse_secondary::Entry;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
     ///
@@ -1125,8 +1125,8 @@ impl<'a, K: Key, V> OccupiedEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
-    /// # use slotmap::sparse_secondary::Entry;
+    /// # use slotmap_fork_lmondada::*;
+    /// # use slotmap_fork_lmondada::sparse_secondary::Entry;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
     ///
@@ -1152,8 +1152,8 @@ impl<'a, K: Key, V> OccupiedEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
-    /// # use slotmap::sparse_secondary::Entry;
+    /// # use slotmap_fork_lmondada::*;
+    /// # use slotmap_fork_lmondada::sparse_secondary::Entry;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
     ///
@@ -1180,8 +1180,8 @@ impl<'a, K: Key, V> OccupiedEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
-    /// # use slotmap::sparse_secondary::Entry;
+    /// # use slotmap_fork_lmondada::*;
+    /// # use slotmap_fork_lmondada::sparse_secondary::Entry;
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
     ///
@@ -1203,8 +1203,8 @@ impl<'a, K: Key, V> OccupiedEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
-    /// # use slotmap::sparse_secondary::Entry;
+    /// # use slotmap_fork_lmondada::*;
+    /// # use slotmap_fork_lmondada::sparse_secondary::Entry;
     ///
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();
@@ -1229,8 +1229,8 @@ impl<'a, K: Key, V> VacantEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
-    /// # use slotmap::sparse_secondary::Entry;
+    /// # use slotmap_fork_lmondada::*;
+    /// # use slotmap_fork_lmondada::sparse_secondary::Entry;
     ///
     /// let mut sm = SlotMap::new();
     /// let mut sec: SparseSecondaryMap<_, ()> = SparseSecondaryMap::new();
@@ -1251,8 +1251,8 @@ impl<'a, K: Key, V> VacantEntry<'a, K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
-    /// # use slotmap::sparse_secondary::Entry;
+    /// # use slotmap_fork_lmondada::*;
+    /// # use slotmap_fork_lmondada::sparse_secondary::Entry;
     ///
     /// let mut sm = SlotMap::new();
     /// let mut sec = SparseSecondaryMap::new();

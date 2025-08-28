@@ -1,5 +1,5 @@
-#![doc(html_root_url = "https://docs.rs/slotmap/1.0.7")]
-#![crate_name = "slotmap"]
+#![doc(html_root_url = "https://docs.rs/slotmap_fork_lmondada/1.0.8")]
+#![crate_name = "slotmap_fork_lmondada"]
 #![cfg_attr(all(nightly, feature = "unstable"), feature(try_reserve))]
 #![cfg_attr(all(not(test), not(feature = "std")), no_std)]
 #![cfg_attr(all(nightly, doc), feature(doc_cfg))]
@@ -32,7 +32,14 @@
         must_use_candidate
     ))]
 
-//! # slotmap
+//! # slotmap_fork_lmondada (fork of slotmap)
+//!
+//! Note: this is a fork of the original `slotmap` crate (release 1.0.7), that
+//! adds a [SlotMap::map] method. This is pending review in the original repo,
+//! see [slotmap/#80](https://github.com/orlp/slotmap/issues/80) and
+//! [slotmap/#133](https://github.com/orlp/slotmap/pull/133).
+//! 
+//! ---
 //!
 //! This library provides a container with persistent unique keys to access
 //! stored values, [`SlotMap`]. Upon insertion a key is returned that can be
@@ -57,7 +64,7 @@
 //! # Examples
 //!
 //! ```
-//! # use slotmap::*;
+//! # use slotmap_fork_lmondada::*;
 //! let mut sm = SlotMap::new();
 //! let foo = sm.insert("foo");  // Key generated on insert.
 //! let bar = sm.insert("bar");
@@ -186,7 +193,7 @@
 //! would use:
 //!
 //! ```
-//! # use slotmap::*;
+//! # use slotmap_fork_lmondada::*;
 //! # #[derive(Copy, Clone)]
 //! # struct Player;
 //! new_key_type! { struct PlayerKey; }
@@ -367,7 +374,7 @@ pub unsafe trait Key:
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = SlotMap::new();
     /// let k = sm.insert(42);
     /// let nk = DefaultKey::null();
@@ -385,7 +392,7 @@ pub unsafe trait Key:
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// new_key_type! { struct MyKey; }
     /// let a = MyKey::null();
     /// let b = MyKey::default();
@@ -401,7 +408,7 @@ pub unsafe trait Key:
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// new_key_type! { struct MyKey; }
     /// let dk = DefaultKey::null();
     /// let mk = MyKey::null();
@@ -420,8 +427,8 @@ pub unsafe trait Key:
 /// # Examples
 ///
 /// ```
-/// # extern crate slotmap;
-/// # use slotmap::*;
+/// # extern crate slotmap_fork_lmondada;
+/// # use slotmap_fork_lmondada::*;
 /// new_key_type! {
 ///     // A private key type.
 ///     struct RocketKey;

@@ -1,6 +1,6 @@
 [package]
-name = "slotmap"
-version = "1.0.7"  # Remember to grep and update version everywhere.
+name = "slotmap_fork_lmondada"
+version = "1.0.8"  # Remember to grep and update version everywhere.
 edition = "2018"
 authors = ["Orson Peters <orsonpeters@gmail.com>"]
 description = "Slotmap data structure"

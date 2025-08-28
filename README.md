@@ -1,4 +1,11 @@
-# slotmap
+# slotmap_fork_lmondada (fork of slotmap)
+
+Note: this is a fork of the original `slotmap` crate (release 1.0.7), that
+adds a [SlotMap::map] method. This is pending review in the original repo,
+see [slotmap/#80](https://github.com/orlp/slotmap/issues/80) and
+[slotmap/#133](https://github.com/orlp/slotmap/pull/133).
+
+---
 
 A Rust library providing three containers with persistent unique keys to access
 stored values, `SlotMap`, `HopSlotMap` and `DenseSlotMap`. Upon insertion a key

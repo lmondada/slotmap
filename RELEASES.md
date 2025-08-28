@@ -1,3 +1,9 @@
+Version 1.0.8
+=============
+
+- Added `SlotMmap::map` implementation.
+- Forked from main repo and renamed to `slotmap_fork_lmondada`.
+ 
 Version 1.0.7
 =============
 

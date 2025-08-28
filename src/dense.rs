@@ -45,7 +45,7 @@ impl<V> DenseSlotMap<DefaultKey, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm: DenseSlotMap<_, i32> = DenseSlotMap::new();
     /// ```
     pub fn new() -> Self {
@@ -60,7 +60,7 @@ impl<V> DenseSlotMap<DefaultKey, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm: DenseSlotMap<_, i32> = DenseSlotMap::with_capacity(10);
     /// ```
     pub fn with_capacity(capacity: usize) -> DenseSlotMap<DefaultKey, V> {
@@ -74,7 +74,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// new_key_type! {
     ///     struct PositionKey;
     /// }
@@ -93,7 +93,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// new_key_type! {
     ///     struct MessageKey;
     /// }
@@ -126,7 +126,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::with_capacity(10);
     /// sm.insert("len() counts actual elements, not capacity");
     /// let key = sm.insert("removed elements don't count either");
@@ -142,7 +142,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// let key = sm.insert("dummy");
     /// assert_eq!(sm.is_empty(), false);
@@ -159,7 +159,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let sm: DenseSlotMap<_, f64> = DenseSlotMap::with_capacity(10);
     /// assert_eq!(sm.capacity(), 10);
     /// ```
@@ -178,7 +178,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// sm.insert("foo");
     /// sm.reserve(32);
@@ -199,7 +199,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// sm.insert("foo");
     /// sm.try_reserve(32).unwrap();
@@ -220,7 +220,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// let key = sm.insert(42);
     /// assert_eq!(sm.contains_key(key), true);
@@ -245,7 +245,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// let key = sm.insert(42);
     /// assert_eq!(sm[key], 42);
@@ -267,7 +267,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// let key = sm.insert_with_key(|k| (k, 20));
     /// assert_eq!(sm[key], (key, 20));
@@ -294,7 +294,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// let key = sm.try_insert_with_key::<_, ()>(|k| Ok((k, 20))).unwrap();
     /// assert_eq!(sm[key], (key, 20));
@@ -372,7 +372,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// let key = sm.insert(42);
     /// assert_eq!(sm.remove(key), Some(42));
@@ -395,7 +395,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     ///
     /// let k3 = sm.insert(2);
@@ -436,7 +436,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// for i in 0..10 {
     ///     sm.insert(i);
@@ -460,7 +460,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// let k = sm.insert(0);
     /// let v: Vec<_> = sm.drain().collect();
@@ -476,7 +476,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// let key = sm.insert("bar");
     /// assert_eq!(sm.get(key), Some(&"bar"));
@@ -506,7 +506,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// let key = sm.insert("bar");
     /// assert_eq!(unsafe { sm.get_unchecked(key) }, &"bar");
@@ -524,7 +524,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// let key = sm.insert(3.5);
     /// if let Some(x) = sm.get_mut(key) {
@@ -555,7 +555,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// let key = sm.insert("foo");
     /// unsafe { *sm.get_unchecked_mut(key) = "bar" };
@@ -578,7 +578,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// let ka = sm.insert("butter");
     /// let kb = sm.insert("apples");
@@ -647,7 +647,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// let ka = sm.insert("butter");
     /// let kb = sm.insert("apples");
@@ -675,7 +675,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// let k0 = sm.insert(0);
     /// let k1 = sm.insert(1);
@@ -700,7 +700,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// let mut sm = DenseSlotMap::new();
     /// let k0 = sm.insert(10);
     /// let k1 = sm.insert(20);
@@ -729,7 +729,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// # use std::collections::HashSet;
     /// let mut sm = DenseSlotMap::new();
     /// let k0 = sm.insert(10);
@@ -749,7 +749,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// # use std::collections::HashSet;
     /// let mut sm = DenseSlotMap::new();
     /// let k0 = sm.insert(10);
@@ -769,7 +769,7 @@ impl<K: Key, V> DenseSlotMap<K, V> {
     /// # Examples
     ///
     /// ```
-    /// # use slotmap::*;
+    /// # use slotmap_fork_lmondada::*;
     /// # use std::collections::HashSet;
     /// let mut sm = DenseSlotMap::new();
     /// sm.insert(1);
